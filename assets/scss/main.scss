@@ -1,0 +1,21 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  color: grey;
+  font-size: 49px;
+}
+
+.home {
+  .header {
+    line-height: 1.4;
+    color: darkgreen;
+  }
+
+  .common{
+    background-color: lightblue;
+    padding: 12px;
+  }
+}

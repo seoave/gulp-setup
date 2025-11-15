@@ -1,0 +1,34 @@
+{
+  "name": "gulp-setup",
+  "version": "1.0.0",
+  "description": "Frontend project using Gulp",
+  "author": "Oleksandr Burkhan <seo.ave@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:seoave/gulp-setup.git"
+  },
+  "scripts": {
+    "dev": "gulp",
+    "prod": "gulp build"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.22",
+    "fs-extra": "^11.3.2",
+    "gulp": "^5.0.1",
+    "gulp-autoprefixer": "^10.0.0",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-postcss": "^10.0.0",
+    "gulp-rename": "^2.1.0",
+    "gulp-sass": "^6.0.1",
+    "gulp-sourcemaps": "^3.0.0",
+    "gulp-terser": "^2.1.0",
+    "sass": "^1.94.0"
+  },
+  "engines": {
+    "node": ">=20.16.0"
+  },
+  "browserslist": [
+    "> 1%"
+  ]
+}
